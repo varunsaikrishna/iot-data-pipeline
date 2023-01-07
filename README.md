@@ -1,1 +1,1 @@
-feat: add authentication middleware\nperf: optimize database queries for dashboard\n
+feat: add authentication middleware\nperf: optimize database queries for dashboard\nchore: cleanup dead code\n
